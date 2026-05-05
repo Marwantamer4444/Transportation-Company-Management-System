@@ -1,0 +1,5 @@
+adel:1234:E0911:Manager
+youssef:1234:E0497:Manager
+ibrahim:1234:E04d:Manager
+anwar:1234:E0398:Manager
+omar:1234:E0876:Manager
